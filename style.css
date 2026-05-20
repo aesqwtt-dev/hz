@@ -1,0 +1,17 @@
+header{
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSva80qn921XF6JDyEMAvAcAibZTDL4nIuOdA&s");
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    color: #fff;
+    font-size: 50px;
+}
+
+main{
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5yE6GHmp5lX5upQHZA_FNBkNXZwCT4jGCHA&s");
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
